@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Genesis Dispute Type Assistant — Login</title>
+
+  <!-- Link to your external CSS -->
+  <link rel="stylesheet" href="tool.css">
+</head>
+<body>
+
+  <!-- Login Page -->
+  <div class="login-container" id="loginPage">
+    <h1>Login</h1>
+    <p class="lead">Enter your username and password to access the tool.</p>
+    <input type="text" id="username" placeholder="Username" />
+    <input type="password" id="password" placeholder="Password" />
+    <button onclick="login()">Login</button>
+    <p id="loginError" class="error">Invalid username or password.</p>
+  </div>
+
+  <!-- Tool Page -->
+  <div class="app-container" id="appPage">
+    <h1>Genesis Dispute Type Assistant</h1>
+    <p class="lead">Paste a consumer message and click “Analyze Type” to detect dispute category.</p>
+
+    <textarea id="inputText" placeholder="Paste or type the consumer message here..."></textarea>
+    <button onclick="analyze()">Analyze Type</button>
+
+    <div id="output"></div>
+
+    <div id="feedbackSection">
+      <h3>🗨️ Think this type is wrong? Tell us why:</h3>
+      <textarea id="feedbackText" placeholder="Example: I think it should be 'Previously Paid' because the customer said..."></textarea>
+      <button class="orange" onclick="sendFeedback()">Send Feedback</button>
+      <div id="feedbackResponse"></div>
+    </div>
+  </div>
+
+  <!-- Link to your external JS -->
+  <script src="tool.js"></script>
+</body>
+</html>
